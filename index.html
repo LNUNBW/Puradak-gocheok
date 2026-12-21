@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>치킨 매장 재고 체크</title>
+  <title>푸라닭 재고 체크</title>
   <meta name="theme-color" content="#0f172a" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -952,7 +952,7 @@
       <div class="header-row-1">
         <div class="brand">
           <div class="brand-icon">🍗</div>
-          <div class="brand-title" id="store-title">치킨 매장 재고 체크</div>
+          <div class="brand-title" id="store-title">푸라닭 재고 체크</div>
         </div>
       </div>
 
@@ -1009,7 +1009,7 @@
       </div>
       <div class="bottom-btn-row">
         <button type="button" class="btn-report" id="btn-open-report">
-          <span>📋 카톡 보고서 생성·복사</span>
+          <span>📋 재고표 생성·복사</span>
         </button>
       </div>
     </footer>
@@ -1094,7 +1094,7 @@
   <div class="modal-backdrop" id="modal-report">
     <div class="modal-sheet">
       <div class="modal-head">
-        <div class="modal-title">📋 카톡 보고서 생성·복사</div>
+        <div class="modal-title">📋 푸라닭 생성·복사</div>
         <button type="button" class="modal-close" data-close="modal-report">✕</button>
       </div>
       <div class="modal-body">
@@ -1112,11 +1112,11 @@
   <div class="modal-backdrop" id="modal-import">
     <div class="modal-sheet">
       <div class="modal-head">
-        <div class="modal-title">📥 카톡 재고표 불러오기</div>
+        <div class="modal-title">📥 재고표 불러오기</div>
         <button type="button" class="modal-close" data-close="modal-import">✕</button>
       </div>
       <div class="modal-body">
-        <textarea id="import-textarea" class="text-area" placeholder="단톡방의 재고표 텍스트를 그대로 붙여넣으세요.&#10;냉장고&#10;- 뼈(마일드) 36마리&#10;..."></textarea>
+        <textarea id="import-textarea" class="text-area" placeholder="재고표 텍스트를 그대로 붙여넣으세요.&#10;냉장고&#10;- 뼈(마일드) 36마리&#10;..."></textarea>
         <label class="check-row" id="import-sync-row">
           <input type="checkbox" id="chk-import-sync" checked />
           <span>구글 시트에도 전체 저장하기</span>
@@ -1862,7 +1862,7 @@
         if (catItems.length === 0) return "";
         const z = catItems.filter(isItemZero).length;
         const activeCls = state.activeCat === cat.key ? "active" : "";
-        const displayName = cat.key === "etc1" ? "기타(상)" : (cat.key === "etc2" ? "기타(하)" : cat.name);
+        const displayName = cat.key === "etc1" ? "기타" : (cat.key === "etc2" ? "기타" : cat.name);
         return `
           <button type="button" class="cat-tab ${activeCls}" data-cat="${escapeHtml(cat.key)}">
             <span>${escapeHtml(displayName)}</span>
