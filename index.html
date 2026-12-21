@@ -2567,8 +2567,8 @@
         ? `- ${it.name} ${formatSingleUnitPart(it.qty1, it.unit1)} ${formatSingleUnitPart(it.qty2, it.unit2)}`
         : `- ${it.name} ${formatSingleUnitPart(it.qty1, it.unit1)}`,
       etc2_jipai_bag: (it) => hasDualQty(it)
-        ? `•${it.name} ${formatSingleUnitPart(it.qty1, it.unit1)} ${formatSingleUnitPart(it.qty2, it.unit2)}`
-        : `•${it.name} ${formatSingleUnitPart(it.qty1, it.unit1)}`
+        ? `-${it.name} ${formatSingleUnitPart(it.qty1, it.unit1)} ${formatSingleUnitPart(it.qty2, it.unit2)}`
+        : `-${it.name} ${formatSingleUnitPart(it.qty1, it.unit1)}`
     };
 
     function formatReportItemLine(it) {

@@ -1,7 +1,7 @@
 {
-  "name": "치킨 매장 재고 체크",
+  "name": "푸라닭 재고 체크",
   "short_name": "재고 체크",
-  "description": "치킨 매장 실시간 재고 체크 및 카톡 보고서 생성 웹 앱",
+  "description": "푸라닭 재고 체크 및 재고표 생성 웹 앱",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
